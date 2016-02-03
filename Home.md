@@ -24,7 +24,7 @@ Sublime Text es un editor de texto y editor de código fuente está escrito en C
 
 Se distribuye de forma gratuita, sin embargo no es software libre o de código abierto, se puede obtener una licencia para su uso ilimitado, pero el no disponer de ésta no genera ninguna limitación más allá de una alerta cada cierto tiempo.
 
-[Terminal](http://www.mastermagazine.info/termino/6861.php)
+# [Terminal](http://www.mastermagazine.info/termino/6861.php)
 Se define como Terminal, aunque también es conocido bajo el nombre de Consola, a todo dispositivo electrónico que forma parte del Hardware de un ordenador, y que tiene la funcionalidad básica de ingresar o mostrar los datos que se encuentran dentro de una computadora o en un determinado sistema de computación.
 
 Un Terminal está destinado al Ingreso y Muestra de Datos, haciendo que el conjunto ordenado de ellos se muestre como una información, y contando con que existen dispositivos que destinan una parte de su capacidad para el procesamiento directo de estos datos (como lo es en el caso de los conocidos como **Terminales Inteligentes**), siendo considerados como **Clientes Pesados**.
@@ -65,3 +65,8 @@ Tipos de Framework:
 - Catalyst	    Framework para aplicaciones web MVC elegante
 - Symfony	    Framework full-stack
 - TurboGears	    Próxima generación construido sobre Pylons
+
+# [Bitnami](http://recursostic.educacion.es/observatorio/web/en/software/software-general/767-bitnami-instalador-de-aplicaciones-web)
+BitNami es un instalador multiplataforma, y con licencia GPL, de aplicaciones web de software libre. Es decir, proporciona instaladores para Linux, Windows y Mac OS y para este último, incluso proporciona en algunos casos versiones para PowerPC y para Intel.
+
+Su objetivo es facilitar la instalación y configuración de gran cantidad de aplicaciones web como por ejemplo: WordPress, Joomla!, Drupal, phpBB, MediaWiki, Alfresco, etcétera. Además instala todos los elementos que requiere el funcionamiento de la aplicación, como puede ser un servidor HTTP Apache, o una base de datos como MySQL.
